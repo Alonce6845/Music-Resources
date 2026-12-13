@@ -6,6 +6,7 @@
 	<title>Harmony Builder</title>
 	<style>
 		:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#203044;background:#f3f6fa;--ink:#23364d;--line:#c8d3df;--blue:#2463a5}
+		.page-heading{max-width:1400px;margin:auto;display:flex;align-items:center;gap:1rem}.home-link{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border-radius:8px}.home-link:hover{background:#ffffff18}.home-link:focus-visible{outline:3px solid #ffbf47;outline-offset:3px}.home-link img{display:block;width:100%;height:100%;object-fit:contain}.page-heading h1{margin:0;font-size:1.6rem}.page-heading p{margin:.3rem 0 0;color:#d7e4f2}
 		*{box-sizing:border-box}body{margin:0}header{background:var(--ink);color:white;padding:1.2rem clamp(1rem,4vw,3rem)}header h1{margin:0;font-size:1.6rem}header p{margin:.3rem 0 0;color:#d7e4f2}
 		main{max-width:1400px;min-width:0;margin:auto;padding:1.25rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}section,.toolbar{min-width:0;max-width:100%;background:white;border:1px solid #dbe3eb;border-radius:12px;padding:1rem;box-shadow:0 2px 8px #25364b0a}h2{font-size:1.08rem;margin:0 0 .8rem}
 		button,input,select{font:inherit}button{border:0;border-radius:7px;background:var(--blue);color:white;padding:.6rem .9rem;cursor:pointer;font-weight:650}button:hover{filter:brightness(.92)}button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}.secondary{background:#526579}
@@ -20,7 +21,7 @@
 	</style>
 </head>
 <body>
-	<header><h1>Harmony Builder</h1><p>Build a progression, listen, and share it with your class.</p></header>
+	<header><div class="page-heading"><a class="home-link" href="./index.html" aria-label="Back to Music Resources home"><img src="./img/logo.png" alt=""></a><div><h1>Harmony Builder</h1><p>Build a progression, listen, and share it with your class.</p></div></div></header>
 	<main>
 		<section class="controls" aria-labelledby="controlsTitle"><h2 id="controlsTitle">Song and playback settings</h2>
 			<div class="toolbar">

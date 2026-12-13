@@ -1,26 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>ModiMaker</title>
+	<style>
+		:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#203044;background:#f3f6fa;--ink:#23364d;--line:#c8d3df;--blue:#2463a5}
+		*{box-sizing:border-box}body{margin:0}
+		header{background:var(--ink);color:white;padding:1.2rem clamp(1rem,4vw,3rem)}
+		.page-heading{max-width:1400px;margin:auto;display:flex;align-items:center;gap:1rem}
+		.page-heading img{width:48px;height:48px;flex:0 0 48px;object-fit:contain}
+		header h1{margin:0;font-size:1.6rem}header p{margin:.3rem 0 0;color:#d7e4f2}
+		main{max-width:1400px;margin:auto;padding:1.25rem}
+		section{background:white;border:1px solid #dbe3eb;border-radius:12px;padding:1rem;box-shadow:0 2px 8px #25364b0a}
+		h2{font-size:1.08rem;margin:0 0 .8rem}
+		.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}
+		.tool-card{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;min-width:0;padding:1.1rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+		.tool-card:hover{border-color:var(--blue);box-shadow:0 4px 14px #25364b18;transform:translateY(-2px)}
+		.tool-card:focus-visible{outline:3px solid #ffbf47;outline-offset:3px}
+		.tool-card h3{margin:0;font-size:1.1rem}
+		.tool-card p{margin:0;color:#526579;line-height:1.5}
+		.tool-card span{margin-top:.25rem;color:var(--blue);font-weight:700}
+		@media(max-width:600px){main{padding:.7rem}.page-heading{gap:.75rem}.page-heading img{width:42px;height:42px;flex-basis:42px}}
+	</style>
 </head>
 <body>
-
-    <h1>Welcome to Music Resources</h1>
-
+	<header>
+		<div class="page-heading">
+			<img src="./img/logo.png" alt="">
+			<div><h1>ModiMaker</h1><p>Choose a tool to build and share music.</p></div>
+		</div>
+	</header>
+	<main>
+		<section aria-labelledby="toolsTitle">
+			<h2 id="toolsTitle">ModiMaker Tools</h2>
+			<nav class="tool-grid" aria-label="Music tools">
+				<a class="tool-card" href="./rhythmIconKit.html">
+					<h3>Rhythm Builder</h3>
+					<p>Create, play, and print rhythmic patterns.</p>
+					<span>Open Rhythm Builder</span>
+				</a>
+				<a class="tool-card" href="./harmonyBuilder.html">
+					<h3>Harmony Builder</h3>
+					<p>Explore chords, create progressions, and hear them in different styles.</p>
+					<span>Open Harmony Builder</span>
+				</a>
+			</nav>
+		</section>
+	</main>
 </body>
-
-<header>
-  <a href="index.html" class="logo-area">
-    <img src="img/logo.png" class="logo" alt="My Website Logo" width="150" height="auto">
-    </a>
-
-      <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="rhythmIconKit.html">Digital Icon Kit</a></li>
-      <li><a href="harmonyBuilder.html">Harmony Builder</a></li>
-    </ul>
-  </nav>
-
 </html>
